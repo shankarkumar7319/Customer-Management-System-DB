@@ -1,0 +1,1 @@
+"Customer Management System is a Spring Boot-based application that manages customer data using MySQL. It provides REST APIs for registration, login, and retrieving customer details, tested via Postman. The system follows a layered architecture with Controller, Service, and Repository, ensuring scalability and clean code structure" 
